@@ -6,7 +6,7 @@ Creates one action group with named receivers. An empty group is useful for loca
 
 ```hcl
 module "on_call" {
-  source              = "../../tf-module-azurerm-monitor-action-group"
+  source              = "../../terraform-azurerm-monitor-action-group"
   workload            = "orders"
   environment         = "prod"
   resource_group_name = "rg-orders-prod"
